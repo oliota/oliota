@@ -292,7 +292,7 @@ alert("First came the fried eggs, then came the chicken."+[ "🐣","🥚", "🐔
 <table cellspacing="0" cellpadding="12" border="1" style="border-collapse:separate; border-spacing:0; border:1px solid #ccc; width:100%;">
   <tr>
     <td style="background:#f9f9f9; text-align:center;">
-      &quot;Discipline is the mark of intelligent living.&quot;<br><strong>— Sathya Sai Baba</strong>
+      &quot;Success is not what you do when you are on top.  Success is how high you bounce when you hit the bottom.&quot;<br><strong>— Sonia Ricotti</strong>
     </td>
   </tr>
 </table>
