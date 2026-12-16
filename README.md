@@ -292,7 +292,7 @@ alert("First came the fried eggs, then came the chicken."+[ "🐣","🥚", "🐔
 <table cellspacing="0" cellpadding="12" border="1" style="border-collapse:separate; border-spacing:0; border:1px solid #ccc; width:100%;">
   <tr>
     <td style="background:#f9f9f9; text-align:center;">
-      &quot;Even the finest sword plunged into salt water will eventually rust.&quot;<br><strong>— Sun Tzu</strong>
+      &quot;Comedy = tragedy + time.&quot;<br><strong>— Carol Burnett</strong>
     </td>
   </tr>
 </table>
