@@ -287,12 +287,12 @@ alert("First came the fried eggs, then came the chicken."+[ "🐣","🥚", "🐔
 
 
 <!-- thought:start -->
-<p><img src="https://img.shields.io/badge/23%2F12%2F2026-Zen--Thought-blue" alt="Date badge" /></p>
+<p><img src="https://img.shields.io/badge/24%2F12%2F2026-Zen--Thought-blue" alt="Date badge" /></p>
 
 <table cellspacing="0" cellpadding="12" border="1" style="border-collapse:separate; border-spacing:0; border:1px solid #ccc; width:100%;">
   <tr>
     <td style="background:#f9f9f9; text-align:center;">
-      &quot;Do it with passion, or not at all.&quot;<br><strong>— Rosa Nouchette Carey</strong>
+      &quot;If you genuinely want something, don't wait for it - teach yourself.&quot;<br><strong>— Gurbaksh Chahal</strong>
     </td>
   </tr>
 </table>
