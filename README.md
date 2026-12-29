@@ -287,12 +287,12 @@ alert("First came the fried eggs, then came the chicken."+[ "🐣","🥚", "🐔
 
 
 <!-- thought:start -->
-<p><img src="https://img.shields.io/badge/28%2F12%2F2026-Zen--Thought-blue" alt="Date badge" /></p>
+<p><img src="https://img.shields.io/badge/29%2F12%2F2026-Zen--Thought-blue" alt="Date badge" /></p>
 
 <table cellspacing="0" cellpadding="12" border="1" style="border-collapse:separate; border-spacing:0; border:1px solid #ccc; width:100%;">
   <tr>
     <td style="background:#f9f9f9; text-align:center;">
-      &quot;Be a gift to everyone who enters your life, and to everyone whose life you enter.&quot;<br><strong>— Neale Donald Walsch</strong>
+      &quot;If the only prayer you ever say in your entire life is thank you, it will be enough.&quot;<br><strong>— Meister Eckhart</strong>
     </td>
   </tr>
 </table>
